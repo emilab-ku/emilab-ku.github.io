@@ -1466,18 +1466,18 @@ a.person-photo:hover {
   display: block;
 }
 
-.person-photo.placeholder {
+.person-open .person-photo.placeholder {
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 2px dashed rgba(138, 21, 56, 0.4);
-  background: var(--crimson-soft);
+  border: 2px dashed #adb2ba;
+  background: #e9eaed;
 }
 
-.person-photo.placeholder span {
+.person-open .person-photo.placeholder span {
   font-size: 40px;
   font-weight: 300;
-  color: var(--crimson);
+  color: var(--muted);
   line-height: 1;
 }
 
@@ -1560,12 +1560,17 @@ a.person-photo:hover {
 /* Open (placeholder) member seats */
 .person-open {
   border-style: dashed;
-  border-color: rgba(138, 21, 56, 0.35);
-  background: linear-gradient(180deg, var(--crimson-soft) 0%, var(--white) 70%);
+  border-color: #bfc3ca;
+  background: linear-gradient(180deg, #eeeff1, var(--white) 85%);
 }
 
-.person-open:hover {
-  border-color: var(--crimson);
+.person-open:hover,
+.person-open:focus-visible {
+  border-color: var(--muted);
+}
+
+.person-open .person-role {
+  color: var(--body);
 }
 
 .person-cta {
