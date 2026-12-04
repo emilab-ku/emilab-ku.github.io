@@ -1383,13 +1383,13 @@ body.home .section {
 }
 
 .person--graduate {
-  background-color: #fbf0f3;
-  border-color: #ead5dc;
+  background-color: #fcf5f7;
+  border-color: #efdee4;
 }
 
 .person--undergrad {
-  background-color: #eff5fa;
-  border-color: #d6e3ed;
+  background-color: #f5f9fc;
+  border-color: #dfeaf1;
 }
 
 .person--graduate .person-role {
