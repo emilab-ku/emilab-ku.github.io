@@ -1382,6 +1382,20 @@ body.home .section {
   color: inherit;
 }
 
+.person--graduate {
+  background-color: #fbf0f3;
+  border-color: #ead5dc;
+}
+
+.person--undergrad {
+  background-color: #eff5fa;
+  border-color: #d6e3ed;
+}
+
+.person--graduate .person-role {
+  text-wrap: balance;
+}
+
 .pi-more-info {
   align-self: flex-end;
   display: inline-flex;
