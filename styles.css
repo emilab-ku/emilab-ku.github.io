@@ -1398,6 +1398,10 @@ body.home .section {
   min-block-size: 3em; /* Reserve two lines before Research Interests. */
 }
 
+.person--graduate .person-role {
+  white-space: nowrap;
+}
+
 .person-role .role-detail {
   display: block;
 }
@@ -1948,6 +1952,19 @@ a.person-photo:hover {
 
   .nav-toggle {
     display: inline-flex;
+  }
+}
+
+/* The four-column team grid is tight just before it switches to two. */
+@media (900px < width <= 1000px) {
+  .person--graduate,
+  .person--undergrad {
+    padding-inline: 12px;
+  }
+
+  .person--graduate .person-role,
+  .person--undergrad .person-role {
+    font-size: 12px;
   }
 }
 
