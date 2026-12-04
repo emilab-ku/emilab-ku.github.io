@@ -1392,8 +1392,18 @@ body.home .section {
   border-color: #dfeaf1;
 }
 
-.person--graduate .person-role {
-  text-wrap: balance;
+.person--graduate .person-role,
+.person--undergrad .person-role {
+  line-height: 1.5;
+  min-block-size: 3em; /* Reserve two lines before Research Interests. */
+}
+
+.person-role .role-detail {
+  display: block;
+}
+
+.person--undergrad .person-role {
+  color: #173e68;
 }
 
 .pi-more-info {
