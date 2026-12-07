@@ -1530,6 +1530,10 @@ a.person-photo:hover {
   white-space: nowrap;
 }
 
+.person--undergrad .person-cv li {
+  white-space: normal;
+}
+
 .person-cv li::before {
   content: "";
   position: absolute;
