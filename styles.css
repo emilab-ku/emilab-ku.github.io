@@ -273,7 +273,7 @@ img {
 }
 
 .hero h1 {
-  font-family: var(--font-display);
+  font-family: "Spectral", "Times New Roman", serif;
   font-weight: 600;
   font-size: clamp(1.25rem, 8.4vw - 4px, 4.375rem);
   line-height: 1.15;
@@ -284,11 +284,6 @@ img {
 
 .hero h1 span {
   display: block;
-}
-
-.hero h1 i {
-  font-weight: 500;
-  margin-inline: 0.04em;
 }
 
 .hero h1 .accent {
