@@ -1059,6 +1059,23 @@ body.home .section {
   font-size: 15.5px;
 }
 
+.news-papers {
+  margin: 6px 0 0;
+  padding: 0;
+}
+
+.news-papers li {
+  display: grid;
+  grid-template-columns: 1.6em 1fr;
+  align-items: baseline;
+}
+
+.news-papers span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--crimson);
+}
+
 .paper-title {
   font-family: "Newsreader", Georgia, serif;
   font-style: italic;
@@ -2167,6 +2184,11 @@ a.person-photo:hover {
 }
 
 @media (max-width: 480px) {
+  .news-item:has(.news-papers) {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
   .profile-timeline li {
     grid-template-columns: 1fr;
     gap: 4px;
