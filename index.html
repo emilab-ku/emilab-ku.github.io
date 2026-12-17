@@ -15,7 +15,7 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600;700;800&family=Spectral:wght@600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261215-2" />
+    <link rel="stylesheet" href="styles.css?v=20261217-1" />
   </head>
   <body class="home">
     <!-- ===== Header ===== -->
@@ -169,6 +169,10 @@
           <ul class="news-list reveal">
             <li class="news-item">
               <span class="news-date">2026 · Dec</span>
+              <span class="news-text">Four papers from our lab and collaborators were accepted to <strong>ICLR 2027</strong>! Congratulations to Ryangkyung Kang and Hongcheol Cho, co-first authors of <a class="paper-title" href="https://arxiv.org/abs/2605.05726" target="_blank" rel="noreferrer">SkillRet</a>, and to the teams behind <a class="paper-title" href="https://arxiv.org/abs/2609.34563" target="_blank" rel="noreferrer">Rethinking Latent Visual Reasoning</a>, <a class="paper-title" href="https://arxiv.org/abs/2610.04198" target="_blank" rel="noreferrer">ALoDLM</a>, and <a class="paper-title" href="https://arxiv.org/abs/2610.05935v1" target="_blank" rel="noreferrer">ThunderSyncRL</a>.</span>
+            </li>
+            <li class="news-item">
+              <span class="news-date">2026 · Dec</span>
               <span class="news-text">Our paper introducing <a class="paper-title" href="https://aim-skku.github.io/A-PACK/" target="_blank" rel="noreferrer">A-PACK</a> for omni-modal token compression was accepted to <strong>AAAI 2027</strong> (in collaboration with Sungkyunkwan University).</span>
             </li>
             <li class="news-item">
@@ -223,7 +227,7 @@
       </section>
 
       <!-- ===== Research highlights ===== -->
-      <section class="section tint">
+      <section class="section tint" id="research-highlights">
         <div class="container">
           <div class="section-head reveal">
             <span class="eyebrow">Selected work</span>
@@ -232,43 +236,43 @@
           </div>
           <div class="card-grid" style="gap:16px">
             <div class="highlight-item reveal">
-              <div class="highlight-thumb">
-                <img src="images/publications/2026-realtimevis-icml.png" alt="Real-Time Visual Attribution Streaming" loading="lazy" />
-              </div>
+              <a class="highlight-thumb" href="https://arxiv.org/pdf/2605.05726v3#page=5" target="_blank" rel="noreferrer" title="View Figure 1 in the paper (PDF)">
+                <img src="images/publications/2027-skillret.png" width="1194" height="423" alt="How SkillRet generates, filters, and validates queries for its training and evaluation sets" loading="lazy" />
+              </a>
               <div>
-                <div class="highlight-venue">ICML 2026 · Spotlight</div>
-                <h3>Real-Time Visual Attribution Streaming in Thinking Model</h3>
-                <p>Streams visual attribution in real time as a reasoning model thinks, revealing which image regions drive each step of its thought.</p>
+                <div class="highlight-venue">ICLR 2027</div>
+                <h3><a href="https://arxiv.org/abs/2605.05726" target="_blank" rel="noreferrer">SkillRet: A Large-Scale Benchmark for Skill Retrieval in LLM Agents</a></h3>
+                <p>SkillRet tests how well agents match user requests to the right skills. The benchmark includes 16,129 skills and 4,392 evaluation queries.</p>
               </div>
             </div>
             <div class="highlight-item reveal">
-              <div class="highlight-thumb">
-                <img src="images/publications/2026-visref.png" alt="VisRef" loading="lazy" />
-              </div>
+              <a class="highlight-thumb" href="https://arxiv.org/pdf/2609.34563v1#page=8" target="_blank" rel="noreferrer" title="View Figure 5 in the paper (PDF)">
+                <img src="images/publications/2027-realvr.png" width="1194" height="498" alt="Visual attention maps for ReaLVR and LVR on three image-based questions" loading="lazy" />
+              </a>
               <div>
-                <div class="highlight-venue">CVPR 2026</div>
-                <h3>VisRef: Visual Refocusing while Thinking Improves Test-Time Scaling</h3>
-                <p>A test-time strategy that lets multimodal reasoning models revisit visual evidence mid-thought to scale reasoning quality.</p>
+                <div class="highlight-venue">ICLR 2027</div>
+                <h3><a href="https://arxiv.org/abs/2609.34563" target="_blank" rel="noreferrer">Rethinking Latent Visual Reasoning: Grounding Latent Reasoning in Visual Evidence</a></h3>
+                <p>ReaLVR compares correct and incorrect answers to identify which reasoning steps need closer attention to the image.</p>
               </div>
             </div>
             <div class="highlight-item reveal">
-              <div class="highlight-thumb">
-                <img src="images/publications/2026-zoo-prune.png" alt="ZOO-Prune" loading="lazy" />
-              </div>
+              <a class="highlight-thumb" href="https://arxiv.org/pdf/2610.04198v1#page=1" target="_blank" rel="noreferrer" title="View Figure 1 in the paper (PDF)">
+                <img src="images/publications/2027-alodlm.png" width="1188" height="408" alt="ALoDLM benchmark scores and the trade-off between accuracy and generation speed on GSM8K" loading="lazy" />
+              </a>
               <div>
-                <div class="highlight-venue">CVPR 2026</div>
-                <h3>ZOO-Prune: Training-Free Token Pruning via Zeroth-Order Gradients</h3>
-                <p>Prunes redundant visual tokens in vision-language models with no training, using zeroth-order gradient estimation.</p>
+                <div class="highlight-venue">ICLR 2027</div>
+                <h3><a href="https://arxiv.org/abs/2610.04198" target="_blank" rel="noreferrer">ALoDLM: Adaptively Looped Diffusion Language Models</a></h3>
+                <p>ALoDLM lets a diffusion language model settle on easy tokens early and spend extra computation on harder ones.</p>
               </div>
             </div>
             <div class="highlight-item reveal">
-              <div class="highlight-thumb">
-                <img src="images/publications/2025-task-vector-quant.png" alt="Task Vector Quantization" loading="lazy" />
-              </div>
+              <a class="highlight-thumb" href="https://arxiv.org/pdf/2610.05935v1#page=3" target="_blank" rel="noreferrer" title="View Figure 2 in the paper (PDF)">
+                <img src="images/publications/2027-thundersyncrl.png" width="1398" height="765" alt="Training schedules for synchronous, asynchronous, and ThunderSyncRL updates in GRPO and on-policy distillation" loading="lazy" />
+              </a>
               <div>
-                <div class="highlight-venue">ICCV 2025</div>
-                <h3>Task Vector Quantization for Memory-Efficient Model Merging</h3>
-                <p>Quantizes task vectors to merge many fine-tuned models into one with a fraction of the memory footprint.</p>
+                <div class="highlight-venue">ICLR 2027</div>
+                <h3><a href="https://arxiv.org/abs/2610.05935v1" target="_blank" rel="noreferrer">ThunderSyncRL: Lossless Acceleration of Agentic Reinforcement Learning</a></h3>
+                <p>ThunderSyncRL overlaps gradient computation with agent rollouts, reaching the same performance as synchronous training up to 1.9× faster.</p>
               </div>
             </div>
           </div>
