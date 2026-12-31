@@ -1488,6 +1488,11 @@ a.person-photo:hover {
   white-space: nowrap;
 }
 
+.person--graduate .person-cv li {
+  white-space: normal;
+  text-wrap: pretty;
+}
+
 .person--undergrad .person-cv li {
   white-space: normal;
 }
