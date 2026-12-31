@@ -1345,6 +1345,11 @@ body.home .section {
   border-color: #efdee4;
 }
 
+.person--doctoral {
+  background-color: #f5e4e9;
+  border-color: #dfbdc9;
+}
+
 .person--undergrad {
   background-color: #f5f9fc;
   border-color: #dfeaf1;
@@ -1362,6 +1367,10 @@ body.home .section {
 
 .person-role .role-detail {
   display: block;
+}
+
+.person--doctoral .person-role {
+  color: var(--crimson-dark);
 }
 
 .person--undergrad .person-role {
